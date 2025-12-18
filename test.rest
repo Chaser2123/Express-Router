@@ -1,0 +1,20 @@
+### main page
+
+GET http://localhost:4000/
+
+###test post request to /pie/applepie
+
+POST http://localhost:4000/pie/applepie
+Content-Type: application/json
+
+###test post request to /classtime
+
+GET http://localhost:4000/classtime/9am-10am
+Content-Type: application/json
+
+{
+    "username": "Alice",
+    "age": "30",
+    "email": "alice@example.com"
+
+}
